@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv generator-info-name="@Tvwish" generator-info-url="https://www.tvwish.com">
+	<channel id="ts8">
+		<display-name>STAR Plus HD</display-name>
+		</channel>
+	<channel id="ts244">
+		<display-name>Star Bharat HD</display-name>
+		</channel>
+	<channel id="ts80">
+		<display-name>SONY MAX HD</display-name>
+		</channel>
+	<channel id="ts15">
+		<display-name>SET HD</display-name>
+		</channel>
+	<programme start="20250414183000 +0000" stop="20250414190000 +0000" channel="ts8" catchup-id="76001457">
+		<title>Udne Ki Aasha</title>
+		<desc>Savitri begins to playfully taunt a clueless Sachin about a secret gift. E397.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/B0A0D48A4A22C14D166FB8EB8B9C237DE11026546.jpg"></icon>
+	</programme>
+	<programme start="20250414190000 +0000" stop="20250414202000 +0000" channel="ts8" catchup-id="76001469">
+		<title>Ishqbaaaz</title>
+		<desc>To Rudra's dismay, Romi and Soumya turn out to be friends; Annika offers to make Soumya and Rudra friends if Shivaay will thank her; Jhanvi rekindles her relationship with Tej with Pinky's help. E43.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/528DEDF02FD8DB6D46550E0C14418C85C10291E2X.jpg"></icon>
+	</programme>
+	<programme start="20250414202000 +0000" stop="20250415003000 +0000" channel="ts8" catchup-id="76001459">
+		<title>Yeh Rishta Kya Kehlata Hai</title>
+		<desc>Gayatri thanks Akshara for taking care of her and fulfilling her duties; Mohit tells Naitik and the family that he got a new job. E246.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/2B1F17F46486C3CFF059834CDC10831CC985E9437.jpg"></icon>
+	</programme>
+	<programme start="20250415003000 +0000" stop="20250415010000 +0000" channel="ts8" catchup-id="76001463">
+		<title>Udne Ki Aasha</title>
+		<desc>Savitri begins to playfully taunt a clueless Sachin about a secret gift. E397.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/B0A0D48A4A22C14D166FB8EB8B9C237DE11026546.jpg"></icon>
+	</programme>
+	<programme start="20250415010000 +0000" stop="20250415013000 +0000" channel="ts8" catchup-id="76001476">
+		<title>Pocket Mein Aasmaan</title>
+		<desc>When Digvijay helps Rani seek permission to study from her home, she gets delighted. E75.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3D1AA7C08B5008250D7A32543C8CAAC9B82AC0077.jpg"></icon>
+	</programme>
+	<programme start="20250415013000 +0000" stop="20250415020000 +0000" channel="ts8" catchup-id="76001478">
+		<title>Anupamaa</title>
+		<desc>When Anil reveals the entire truth about Khyati, Prem seeks forgiveness from her. E1618.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/EB3D185F79B95CA2B812EBBB8D157C86D2B729383.jpg"></icon>
+	</programme>
+	<programme start="20250415020000 +0000" stop="20250415023000 +0000" channel="ts8" catchup-id="76001460">
+		<title>Yeh Rishta Kya Kehlata Hai</title>
+		<desc>Everyone tries to convince Armaan to return to the law firm and save it. E4764.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/E6C2740EA36703C57B0B8A1CFC8AB89BA496AC40J.jpg"></icon>
+	</programme>
+	<programme start="20250415023000 +0000" stop="20250415040000 +0000" channel="ts8" catchup-id="76001479">
+		<title>Ye Hai Mohabbatein</title>
+		<desc>Mrs Bhalla informs Mr Bhalla about Raman's rude behaviour towards Ruhi; Ishita treats Ruhi's toothache at her clinic; she apologises to Mrs Bhalla on behalf of her mother. E07.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/B640861B79CE85C8E334F59965FFFCBEB4B89053U.jpg"></icon>
+	</programme>
+	<programme start="20250415040000 +0000" stop="20250415043000 +0000" channel="ts8" catchup-id="76001464">
+		<title>Udne Ki Aasha</title>
+		<desc>Savitri begins to playfully taunt a clueless Sachin about a secret gift. E397.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/B0A0D48A4A22C14D166FB8EB8B9C237DE11026546.jpg"></icon>
+	</programme>
+	<programme start="20250415043000 +0000" stop="20250415050000 +0000" channel="ts8" catchup-id="76001467">
+		<title>Yeh Rishta Kya Kehlata Hai</title>
+		<desc>Everyone tries to convince Armaan to return to the law firm and save it. E4764.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/E6C2740EA36703C57B0B8A1CFC8AB89BA496AC40J.jpg"></icon>
+	</programme>
+	<programme start="20250415050000 +0000" stop="20250415060000 +0000" channel="ts8" catchup-id="76001472">
+		<title>Jhanak</title>
+		<desc>Jhanak is left astounded when Aniruddha comes with divorce papers. E510.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/7F14AFF1ED8166001CD77AC9704249616CDE960DW.jpg"></icon>
+	</programme>
+	<programme start="20250415060000 +0000" stop="20250415073000 +0000" channel="ts8" catchup-id="76001465">
+		<title>Ishqbaaaz</title>
+		<desc>Shivaay is upset that Annika is given the mansion's security code on Dadi's orders; Ishana is in a bind when she runs into Riddhima while out with Omkara; a man in a hood sets off the mansion's alarm. Repeat - Mon - Sun 12:30 am, E44.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/7C06CF94A2F44C45BE1CC5C8A5E19F5141C8053D6.jpg"></icon>
+	</programme>
+	<programme start="20250415073000 +0000" stop="20250415130000 +0000" channel="ts8" catchup-id="76001461">
+		<title>Yeh Rishta Kya Kehlata Hai</title>
+		<desc>Dadi refuses to take her medicines but Akshara talks to her and makes her take it; Anshuman tells Akshara that Dadi is not well and asks Akshara to visit her. Repeat - Mon - Sun 10:00 am, E247.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/0D29D1DF07B3AC4B8D6EA548F6AF193A94D3A60E7.jpg"></icon>
+	</programme>
+	<programme start="20250415130000 +0000" stop="20250415133000 +0000" channel="ts8" catchup-id="76001477">
+		<title>Pocket Mein Aasmaan</title>
+		<desc>When Digvijay helps Rani seek permission to study from her home, she gets delighted. E76.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/EF3B4E46916728058304C32BAE31ABB9C6BF053CN.jpg"></icon>
+	</programme>
+	<programme start="20250415133000 +0000" stop="20250415140000 +0000" channel="ts8" catchup-id="76001468">
+		<title>Iss Ishq Ka...Rabb Rakha</title>
+		<desc>When Ranbir sees the lab test results, he is left astounded. E210.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/7438D65EF9745A1133B7ABB50273435718EEAE58Y.jpg"></icon>
+	</programme>
+	<programme start="20250415140000 +0000" stop="20250415143000 +0000" channel="ts8" catchup-id="76001466">
+		<title>Ghum Hai Kisikey Pyaar Meiin</title>
+		<desc>Things get out of control when Leena is reluctant to accept Teju as Neil's wife. E1546.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/E9BD075FF6B910E283B7D234D991069BB3270DB7W.jpg"></icon>
+	</programme>
+	<programme start="20250415143000 +0000" stop="20250415150000 +0000" channel="ts8" catchup-id="76001458">
+		<title>Jaadu Teri Nazar Dayan Ka Mausam</title>
+		<desc>Harsh and Arjun try to rescue Vihaan, who begins to bleed severely. E57.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/E035A75C89E807783932F9686A015AA2E7227446F.jpg"></icon>
+	</programme>
+	<programme start="20250415150000 +0000" stop="20250415153000 +0000" channel="ts8" catchup-id="76001475">
+		<title>Advocate Anjali Awasthi</title>
+		<desc>Raghav is taken a back when Anjali confronts him and questions him about the attack. E249.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/B3A8A1EADDE58F583DBB13FCE0A0A59A2E245089M.jpg"></icon>
+	</programme>
+	<programme start="20250415153000 +0000" stop="20250415160000 +0000" channel="ts8" catchup-id="76001473">
+		<title>Udne Ki Aasha</title>
+		<desc>Savitri begins to playfully taunt a clueless Sachin about a secret gift. E398.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/57E11724FB2F4FFDB2B4DDE604AB89A6A1649601K.jpg"></icon>
+	</programme>
+	<programme start="20250415160000 +0000" stop="20250415163000 +0000" channel="ts8" catchup-id="76001471">
+		<title>Yeh Rishta Kya Kehlata Hai</title>
+		<desc>Everyone tries to convince Armaan to return to the law firm and save it. Repeat - Mon - Sun 10:00 am, E4765.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/08ECE5FA69A8E370E11E98B66450031E301029AC9.jpg"></icon>
+	</programme>
+	<programme start="20250415163000 +0000" stop="20250415170000 +0000" channel="ts8" catchup-id="76001474">
+		<title>Anupamaa</title>
+		<desc>When Anil reveals the entire truth about Khyati, Prem seeks forgiveness from her. Repeat - Mon - Sun 7:00 am, E1619.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/A59A8B87678905EB6096C3269DA19A90F016B0D8U.jpg"></icon>
+	</programme>
+	<programme start="20250415170000 +0000" stop="20250415180000 +0000" channel="ts8" catchup-id="76001470">
+		<title>Jhanak</title>
+		<desc>Jhanak is left astounded when Aniruddha comes with divorce papers. E511.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/998D59CA5CE3F61C018A5125F71B1FD020DC2B048.jpg"></icon>
+	</programme>
+	<programme start="20250415180000 +0000" stop="20250415183000 +0000" channel="ts8" catchup-id="76001462">
+		<title>Pocket Mein Aasmaan</title>
+		<desc>When Digvijay helps Rani seek permission to study from her home, she gets delighted. E76.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/EF3B4E46916728058304C32BAE31ABB9C6BF053CN.jpg"></icon>
+	</programme>
+	<programme start="20250414183000 +0000" stop="20250414193000 +0000" channel="ts244" catchup-id="76001092">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E42.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414193000 +0000" stop="20250414203000 +0000" channel="ts244" catchup-id="76001103">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E2309.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414203000 +0000" stop="20250414213000 +0000" channel="ts244" catchup-id="76001075">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E487.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414213000 +0000" stop="20250414220000 +0000" channel="ts244" catchup-id="76001076">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1505.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414220000 +0000" stop="20250414223000 +0000" channel="ts244" catchup-id="76001091">
+		<title>Savdhaan India</title>
+		<desc>Through a dramatised portrayal of real-life crimes and their investigations, the host tries to create awareness among viewers and encourages them to take charge of their personal safety. S01 E234.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16840581_b_h10_ac.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414223000 +0000" stop="20250414233000 +0000" channel="ts244" catchup-id="76001105">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1250.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414233000 +0000" stop="20250415003000 +0000" channel="ts244" catchup-id="76001104">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E42.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415003000 +0000" stop="20250415010000 +0000" channel="ts244" catchup-id="76001090">
+		<title>Jai Kanhaiya Lal Ki</title>
+		<desc>Kans sends his army to Gokul, ordering the villagers to pay their taxes. Krishna and the children carry out their plan. S01 E40.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p21870100_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415010000 +0000" stop="20250415013000 +0000" channel="ts244" catchup-id="76001097">
+		<title>Jai Kanhaiya Lal Ki</title>
+		<desc>Krishna finds butter, savoring it with friends. Later, they cleverly conceal all dairy products from Kans' soldiers, confusing them. S01 E41.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p21870101_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415013000 +0000" stop="20250415020000 +0000" channel="ts244" catchup-id="76001100">
+		<title>RadhaKrishn</title>
+		<desc>Highly impressed with Krishna, Radha lavishes him with praise before all the villagers and presents a dance performance to honour him. Krishna is forced to tackle Keshi, an asura sent by Kans. S01 E173.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16837701_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415020000 +0000" stop="20250415023000 +0000" channel="ts244" catchup-id="76001098">
+		<title>RadhaKrishn</title>
+		<desc>Radha is all praises for Krishna and gives him the nickname, Keshav, after he kills Keshi. Kans becomes horrified when learning the news about Keshi. S01 E174.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16837702_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415023000 +0000" stop="20250415030000 +0000" channel="ts244" catchup-id="76001085">
+		<title>RadhaKrishn</title>
+		<desc>While Chandravali is falling for Soham, Krishna plans to use Chandravali's newfound love for Soham to help Radha regain her individuality. S01 E175.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16842586_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415030000 +0000" stop="20250415033000 +0000" channel="ts244" catchup-id="76001080">
+		<title>RadhaKrishn</title>
+		<desc>Swayed by Krishna, Radha sets aside her doubts about Soham. Later, she accepts Chandravali's feelings for him, despite her earlier misgivings. S01 E176.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16847641_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415033000 +0000" stop="20250415040000 +0000" channel="ts244" catchup-id="76001078">
+		<title>Mahabharat</title>
+		<desc>A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War. S01 E124.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p25108912_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415040000 +0000" stop="20250415043000 +0000" channel="ts244" catchup-id="76001077">
+		<title>Mahabharat</title>
+		<desc>A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War. S01 E125.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p25108918_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415043000 +0000" stop="20250415050000 +0000" channel="ts244" catchup-id="76001087">
+		<title>Mahabharat</title>
+		<desc>A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War. S01 E126.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p25108923_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415050000 +0000" stop="20250415053000 +0000" channel="ts244" catchup-id="76001081">
+		<title>Uttar Ramayan</title>
+		<desc>Ram gets vital advice from Gurudev to become a successful leader and lead his citizens. Later, in the courtroom, Ram's actions startle everyone. S01 E12.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p11873955_b_h8_ae.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415053000 +0000" stop="20250415063000 +0000" channel="ts244" catchup-id="76001083">
+		<title>Lakshya</title>
+		<desc>Unit 9 examines a string of thefts occurring in the locality. Their investigation reveal the taxi drivers to be the offenders who orchestrate the robberies. S01 E64.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p29837092_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415063000 +0000" stop="20250415073000 +0000" channel="ts244" catchup-id="76001088">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1595.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415073000 +0000" stop="20250415083000 +0000" channel="ts244" catchup-id="76001073">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1125.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415083000 +0000" stop="20250415093000 +0000" channel="ts244" catchup-id="76001106">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E931.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415093000 +0000" stop="20250415103000 +0000" channel="ts244" catchup-id="76001086">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1938.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415103000 +0000" stop="20250415113000 +0000" channel="ts244" catchup-id="76001093">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1272.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415113000 +0000" stop="20250415123000 +0000" channel="ts244" catchup-id="76001095">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E85.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415123000 +0000" stop="20250415133000 +0000" channel="ts244" catchup-id="76001099">
+		<title>Lakshya</title>
+		<desc>Inspector Vikrant Gaikwad visits his old school principal. However, his trip takes a dark turn when he discovers that his teacher has been killed. S01 E38.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p29567428_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415133000 +0000" stop="20250415134000 +0000" channel="ts244" catchup-id="76001096">
+		<title>Devon Ke Dev Mahadev</title>
+		<desc>Sati struggles with thoughts of Shiva while trapped in a stormy forest. Later, she angrily vows to resist his influence over her mind and her father's realm. S01 E10.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p18223123_e_h8_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415134000 +0000" stop="20250415135000 +0000" channel="ts244" catchup-id="76001082">
+		<title>Mahabharat</title>
+		<desc>Amba seeks a rebirth from Lord Shiva when he intervenes to stop the war between Bhishma and Parashurama. Later, she is reborn as Shikhandini in the kingdom of Panchala. S01 E07.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p21403718_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415135000 +0000" stop="20250415140000 +0000" channel="ts244" catchup-id="76001101">
+		<title>RadhaKrishn</title>
+		<desc>After Krishna claims that he is in love with a girl, Radha asks him to reveal her name. Kansa creates a strategy to defeat Krishna. S01 E10.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16110172_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415140000 +0000" stop="20250415143000 +0000" channel="ts244" catchup-id="76001094">
+		<title>RadhaKrishn</title>
+		<desc>Furious at Krishna for playing a prank on her, Radha sets various traps for him. S01 E150.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p16741063_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415143000 +0000" stop="20250415150000 +0000" channel="ts244" catchup-id="76001102">
+		<title>Uttar Ramayan</title>
+		<desc>Valmiki asks his disciple to get herbs to strengthen Luv and Kush. Later, Valmiki begins to train Luv and Kush in archery. S01 E13.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p11873955_b_h8_ae.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415150000 +0000" stop="20250415153000 +0000" channel="ts244" catchup-id="76001079">
+		<title>Mahabharat</title>
+		<desc>A dynastic struggle between the collateral branches of the Kuru clan, the Kauravas and Pandavas, for the throne of Hastinapur leads to the Kurukshetra War. S01 E49.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p18253605_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415153000 +0000" stop="20250415163000 +0000" channel="ts244" catchup-id="76001074">
+		<title>Lakshya</title>
+		<desc>Lakshya S01 E74.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p29837282_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415163000 +0000" stop="20250415173000 +0000" channel="ts244" catchup-id="76001084">
+		<title>10:29 Ki Aakhri Dastak</title>
+		<desc>Abhimanyu's jealousy sparks when Preeti interacts with a stranger. Abhimanyu is stunned upon finding Daayan's sari in his room. S01 E06.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p27552152_e_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415173000 +0000" stop="20250415183000 +0000" channel="ts244" catchup-id="76001089">
+		<title>Savdhaan India: Rewind</title>
+		<desc>The host sheds light on real-life criminal cases and crime stories while giving an insight into the investigation process involved in catching the culprit. S01 E1040.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p26446184_b_h10_aa.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414183000 +0000" stop="20250414213000 +0000" channel="ts80" catchup-id="76042296">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414213000 +0000" stop="20250415003000 +0000" channel="ts80" catchup-id="76042295">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415003000 +0000" stop="20250415033000 +0000" channel="ts80" catchup-id="76042297">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415033000 +0000" stop="20250415063000 +0000" channel="ts80" catchup-id="76042291">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415063000 +0000" stop="20250415093000 +0000" channel="ts80" catchup-id="76042293">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415093000 +0000" stop="20250415123000 +0000" channel="ts80" catchup-id="76042292">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415123000 +0000" stop="20250415153000 +0000" channel="ts80" catchup-id="76042294">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250415153000 +0000" stop="20250415183000 +0000" channel="ts80" catchup-id="76042298">
+		<title>Movie</title>
+		<desc>Movie United States.</desc>
+		<icon src="http://ttpl.tmsimg.com/assets/p809737_b_h8_aj.jpg?lock=1280x720"></icon>
+	</programme>
+	<programme start="20250414193000 +0000" stop="20250414221000 +0000" channel="ts15" catchup-id="76040745">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E13.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/BB842C9D69F7BBF37C0ECDC36A768DF4099A65406.jpg"></icon>
+	</programme>
+	<programme start="20250414221000 +0000" stop="20250415013000 +0000" channel="ts15" catchup-id="76040747">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E62.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3503CDB9C6639E85B7852CAB704AEA9976A9ABDFP.jpg"></icon>
+	</programme>
+	<programme start="20250415013000 +0000" stop="20250415021000 +0000" channel="ts15" catchup-id="76040755">
+		<title>Best Of The Kapil Sharma Show</title>
+		<desc>The best moments from a show where ace stand-up comedian and host Kapil Sharma gets up close and personal with the invited celebrities. Repeat - Thu 9:00 am, S01 E11.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/7F830BA47D587F917B49909D2A1D1A87A856AF211.jpg"></icon>
+	</programme>
+	<programme start="20250415021000 +0000" stop="20250415025000 +0000" channel="ts15" catchup-id="76040741">
+		<title>Celebrity MasterChef</title>
+		<desc>Five celebrity finalists showcase their culinary skills as they attempt to prepare a cuisine made by Chef Saransh Goila. E50.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/04952D0D7EAA886FC0E19691C79AC6B2AD8FFB6A3.jpg"></icon>
+	</programme>
+	<programme start="20250415025000 +0000" stop="20250415034000 +0000" channel="ts15" catchup-id="76040742">
+		<title>Celebrity MasterChef</title>
+		<desc>Celebrity contestants take on Chef Saransh Goila's cuisine challenge as they compete to secure their spot at the finale. E51.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/04952D0D7EAA886FC0E19691C79AC6B2AD8FFB6A3.jpg"></icon>
+	</programme>
+	<programme start="20250415034000 +0000" stop="20250415062000 +0000" channel="ts15" catchup-id="76040750">
+		<title>Best Of The Kapil Sharma Show</title>
+		<desc>The best moments from a show where ace stand-up comedian and host Kapil Sharma gets up close and personal with the invited celebrities. Repeat - Tue - Thu 10:30 am, S02 E17.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/4284AF0B1BDCA326DCF86824EABBF146D5243FAFT.jpg"></icon>
+	</programme>
+	<programme start="20250415062000 +0000" stop="20250415074000 +0000" channel="ts15" catchup-id="76040748">
+		<title>Indian Idol</title>
+		<desc>Various talented participants from India compete against each other during a singing competition in order to impress the judges and win the title. S15 E48.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/63C5DC117CA43EE65524CDE24066D8291CF0A3DEY.jpg"></icon>
+	</programme>
+	<programme start="20250415074000 +0000" stop="20250415083000 +0000" channel="ts15" catchup-id="76040736">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E63.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3503CDB9C6639E85B7852CAB704AEA9976A9ABDFP.jpg"></icon>
+	</programme>
+	<programme start="20250415083000 +0000" stop="20250415110000 +0000" channel="ts15" catchup-id="76040751">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E62.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3503CDB9C6639E85B7852CAB704AEA9976A9ABDFP.jpg"></icon>
+	</programme>
+	<programme start="20250415110000 +0000" stop="20250415124000 +0000" channel="ts15" catchup-id="76040754">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E13.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/BB842C9D69F7BBF37C0ECDC36A768DF4099A65406.jpg"></icon>
+	</programme>
+	<programme start="20250415124000 +0000" stop="20250415133000 +0000" channel="ts15" catchup-id="76040735">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E62.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3503CDB9C6639E85B7852CAB704AEA9976A9ABDFP.jpg"></icon>
+	</programme>
+	<programme start="20250415133000 +0000" stop="20250415140000 +0000" channel="ts15" catchup-id="76040733">
+		<title>Mere Sai - Shraddha Aur Saburi</title>
+		<desc>Chaudhary and Shukla tell Sai that all the farmers have already given their thumb impression on their contracts. However, the thumb impressions disappear within minutes leaving everyone shocked. E443.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/59DE7C7DDB3B3AB8E37378548535BEFBD8A2AEEBH.jpg"></icon>
+	</programme>
+	<programme start="20250415140000 +0000" stop="20250415143000 +0000" channel="ts15" catchup-id="76040740">
+		<title>Mere Sai - Shraddha Aur Saburi</title>
+		<desc>When Shamrao returns Ramlal's lost purse, he is accused of stealing money from the purse. Later, Usha begins to worry about the changes brought by her father-in-law's daily routine. E444.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/FBDD52DA3DAF6F571420E98BF80391DA3CD2D533I.jpg"></icon>
+	</programme>
+	<programme start="20250415143000 +0000" stop="20250415153000 +0000" channel="ts15" catchup-id="76040744">
+		<title>Celebrity MasterChef</title>
+		<desc>Five contestants face a challenge to craft a cuisine built around a single ingredient, as presented by special guest Munawar Faruqui. E52.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/04952D0D7EAA886FC0E19691C79AC6B2AD8FFB6A3.jpg"></icon>
+	</programme>
+	<programme start="20250415153000 +0000" stop="20250415163000 +0000" channel="ts15" catchup-id="76040746">
+		<title>Radhika Dil Se</title>
+		<desc>Radhika Agarwal, a young woman who is overweight, longs for real relationships while navigating the challenges of societal norms where standards of beauty often overshadow character. E22.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/0BED33ADF1C96EBBFECB96C84DF24B636768932B0.jpg"></icon>
+	</programme>
+	<programme start="20250415163000 +0000" stop="20250415173000 +0000" channel="ts15" catchup-id="76040749">
+		<title>Kaun Banega Crorepati</title>
+		<desc>The host asks a series of questions to several contestants to test their general knowledge and give them a chance to win a cash prize. S15 E01.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/EAFBDEC751C3C34DB1E8B6B84C64C1F23CC1CD456.jpg"></icon>
+	</programme>
+	<programme start="20250415173000 +0000" stop="20250415205000 +0000" channel="ts15" catchup-id="76040739">
+		<title>Best Of Crime Patrol</title>
+		<desc>Some of the best cases of 'Crime Patrol', which investigates how innocent people turn into criminals due to the influence of evil in society. Repeat - Mon - Sat 1:10 pm, E63.</desc>
+		<icon src="http://imagestataplay.whatsonindia.com/dasimages/landscape/1280x720/3503CDB9C6639E85B7852CAB704AEA9976A9ABDFP.jpg"></icon>
+	</programme>
